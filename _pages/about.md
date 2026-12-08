@@ -9,13 +9,11 @@ redirect_from:
 
 ## About Me
 
-In machine learning, I’m driven by the question: *what is the best we can do with the data we have?*
-
 In the past, I worked at the Vector Institute in Toronto, Canada, researching representation learning for the human gut microbiome. I've also been a Software Engineer at AMD.
 
 I'm originally from Edmonton, Alberta, Canada.
 
-I love teaching too! I'm a Teaching Assistant for five first-year Engineering and Computer Science courses at the University of Toronto:
+I love teaching! I've been a Teaching Assistant for several first-year Linear Algebra and Computer Science courses at the University of Toronto:
 
 - [ESC180: Introduction to Computer Programming](https://engineering.calendar.utoronto.ca/course/esc180h1)
 - [ESC190: Computer Algorithms and Data Structures](https://engineering.calendar.utoronto.ca/course/esc190h1)
@@ -26,7 +24,7 @@ I love teaching too! I'm a Teaching Assistant for five first-year Engineering an
 
 ## Research Interests
 
-I am interested in using AI as a tool to solve problems in medicine.
+I am interested in using AI as a tool to solve problems in medicine. I would love to work with omics data!
 
 ## Outside of Research
 
